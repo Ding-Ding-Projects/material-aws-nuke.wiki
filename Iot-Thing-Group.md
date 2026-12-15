@@ -1,0 +1,9 @@
+
+# IoTThingGroup
+
+
+## Resource
+
+```text
+IoTThingGroup
+```

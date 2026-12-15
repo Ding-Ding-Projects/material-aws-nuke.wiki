@@ -1,0 +1,9 @@
+
+# AppStreamFleetState
+
+
+## Resource
+
+```text
+AppStreamFleetState
+```

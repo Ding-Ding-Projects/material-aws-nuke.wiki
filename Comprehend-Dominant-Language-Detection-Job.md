@@ -1,0 +1,9 @@
+
+# ComprehendDominantLanguageDetectionJob
+
+
+## Resource
+
+```text
+ComprehendDominantLanguageDetectionJob
+```

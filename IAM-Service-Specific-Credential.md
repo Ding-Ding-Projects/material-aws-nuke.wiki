@@ -1,0 +1,9 @@
+
+# IAMServiceSpecificCredential
+
+
+## Resource
+
+```text
+IAMServiceSpecificCredential
+```

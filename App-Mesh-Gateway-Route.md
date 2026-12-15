@@ -1,0 +1,9 @@
+
+# AppMeshGatewayRoute
+
+
+## Resource
+
+```text
+AppMeshGatewayRoute
+```

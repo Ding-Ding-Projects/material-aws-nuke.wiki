@@ -1,0 +1,9 @@
+
+# KinesisAnalyticsApplication
+
+
+## Resource
+
+```text
+KinesisAnalyticsApplication
+```

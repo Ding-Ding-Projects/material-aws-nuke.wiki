@@ -1,0 +1,9 @@
+
+# SecurityHub
+
+
+## Resource
+
+```text
+SecurityHub
+```

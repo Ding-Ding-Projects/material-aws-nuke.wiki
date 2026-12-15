@@ -1,0 +1,9 @@
+
+# CodeArtifactRepository
+
+
+## Resource
+
+```text
+CodeArtifactRepository
+```

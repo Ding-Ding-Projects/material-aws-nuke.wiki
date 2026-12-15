@@ -1,0 +1,9 @@
+
+# ComprehendEventsDetectionJob
+
+
+## Resource
+
+```text
+ComprehendEventsDetectionJob
+```

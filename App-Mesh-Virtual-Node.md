@@ -1,0 +1,9 @@
+
+# AppMeshVirtualNode
+
+
+## Resource
+
+```text
+AppMeshVirtualNode
+```

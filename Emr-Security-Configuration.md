@@ -1,0 +1,9 @@
+
+# EMRSecurityConfiguration
+
+
+## Resource
+
+```text
+EMRSecurityConfiguration
+```

@@ -1,0 +1,1 @@
+This wiki is copied from the [docs folder](https://github.com/Ding-Ding-Projects/material-aws-nuke/tree/main/docs) every time it changes on main. Edit the docs there, not here. The same pages are on the [website](https://ding-ding-projects.github.io/material-aws-nuke/docs/).

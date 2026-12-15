@@ -1,0 +1,9 @@
+
+# AppStreamStackFleetAttachment
+
+
+## Resource
+
+```text
+AppStreamStackFleetAttachment
+```

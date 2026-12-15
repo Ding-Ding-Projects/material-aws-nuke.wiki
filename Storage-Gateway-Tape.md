@@ -1,0 +1,9 @@
+
+# StorageGatewayTape
+
+
+## Resource
+
+```text
+StorageGatewayTape
+```

@@ -1,0 +1,9 @@
+
+# ComprehendEntityRecognizer
+
+
+## Resource
+
+```text
+ComprehendEntityRecognizer
+```

@@ -1,0 +1,9 @@
+
+# TranscribeCallAnalyticsCategory
+
+
+## Resource
+
+```text
+TranscribeCallAnalyticsCategory
+```

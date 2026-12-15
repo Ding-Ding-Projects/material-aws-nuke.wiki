@@ -1,0 +1,9 @@
+
+# IoTThingType
+
+
+## Resource
+
+```text
+IoTThingType
+```

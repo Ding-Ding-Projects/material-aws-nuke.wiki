@@ -1,0 +1,9 @@
+
+# ServiceCatalogConstraintPortfolioAttachment
+
+
+## Resource
+
+```text
+ServiceCatalogConstraintPortfolioAttachment
+```

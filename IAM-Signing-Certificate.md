@@ -1,0 +1,9 @@
+
+# IAMSigningCertificate
+
+
+## Resource
+
+```text
+IAMSigningCertificate
+```

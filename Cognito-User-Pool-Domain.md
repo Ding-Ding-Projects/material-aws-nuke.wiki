@@ -1,0 +1,9 @@
+
+# CognitoUserPoolDomain
+
+
+## Resource
+
+```text
+CognitoUserPoolDomain
+```

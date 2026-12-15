@@ -1,0 +1,9 @@
+
+# TranscribeTranscriptionJob
+
+
+## Resource
+
+```text
+TranscribeTranscriptionJob
+```

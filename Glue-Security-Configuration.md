@@ -1,0 +1,9 @@
+
+# GlueSecurityConfiguration
+
+
+## Resource
+
+```text
+GlueSecurityConfiguration
+```

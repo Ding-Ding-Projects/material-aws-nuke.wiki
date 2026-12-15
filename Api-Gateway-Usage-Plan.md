@@ -1,0 +1,42 @@
+
+# APIGatewayUsagePlan
+
+
+## Resource
+
+```text
+APIGatewayUsagePlan
+```
+
+### Alternative Resource
+
+> **Warning: Cloud Control API - Alternative Resource**
+>
+> This resource conflicts with an alternative resource that can be controlled and used via Cloud Control API. If you
+> use this alternative resource, please note that any properties listed on this page may not be valid. You will need
+> run the tool to determine what properties are available for the alternative resource via the Cloud Control API.
+> Please refer to the documentation for [Cloud Control Resources](Config-Cloud-Control) for more information.
+
+```text
+AWS::ApiGateway::UsagePlan
+```
+## Properties
+
+
+- `Name`: No Description
+- `UsagePlanID`: No Description
+- `tag:<key>:`: This resource has tags with property `Tags`. These are key/value pairs that are
+	added as their own property with the prefix of `tag:` (e.g. [tag:example: "value"]) 
+
+> **Note: Using Properties**
+>
+> Properties are what [Filters](Config-Filtering) are written against in your configuration. You use the property
+> names to write filters for what you want to **keep** and omit from the nuke process.
+
+### String Property
+
+The string representation of a resource is generally the value of the Name, ID or ARN field of the resource. Not all
+resources support properties. To write a filter against the string representation, simply omit the `property` field in
+the filter.
+
+The string value is always what is used in the output of the log format when a resource is identified.

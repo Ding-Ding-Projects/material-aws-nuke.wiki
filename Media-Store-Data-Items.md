@@ -1,0 +1,9 @@
+
+# MediaStoreDataItems
+
+
+## Resource
+
+```text
+MediaStoreDataItems
+```

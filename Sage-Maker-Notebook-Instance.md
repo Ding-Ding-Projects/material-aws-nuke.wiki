@@ -1,0 +1,9 @@
+
+# SageMakerNotebookInstance
+
+
+## Resource
+
+```text
+SageMakerNotebookInstance
+```

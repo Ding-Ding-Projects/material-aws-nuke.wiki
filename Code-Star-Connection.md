@@ -1,0 +1,9 @@
+
+# CodeStarConnection
+
+
+## Resource
+
+```text
+CodeStarConnection
+```

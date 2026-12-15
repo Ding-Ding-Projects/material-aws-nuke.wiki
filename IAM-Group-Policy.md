@@ -1,0 +1,9 @@
+
+# IAMGroupPolicy
+
+
+## Resource
+
+```text
+IAMGroupPolicy
+```

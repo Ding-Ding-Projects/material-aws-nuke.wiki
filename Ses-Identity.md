@@ -1,0 +1,9 @@
+
+# SESIdentity
+
+
+## Resource
+
+```text
+SESIdentity
+```

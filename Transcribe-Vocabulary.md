@@ -1,0 +1,9 @@
+
+# TranscribeVocabulary
+
+
+## Resource
+
+```text
+TranscribeVocabulary
+```

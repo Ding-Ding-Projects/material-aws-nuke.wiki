@@ -1,0 +1,9 @@
+
+# RedshiftScheduledAction
+
+
+## Resource
+
+```text
+RedshiftScheduledAction
+```

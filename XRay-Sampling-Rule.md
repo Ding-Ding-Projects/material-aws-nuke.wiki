@@ -1,0 +1,9 @@
+
+# XRaySamplingRule
+
+
+## Resource
+
+```text
+XRaySamplingRule
+```

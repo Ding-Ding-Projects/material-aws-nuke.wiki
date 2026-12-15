@@ -1,0 +1,9 @@
+
+# GlueDataBrewRulesets
+
+
+## Resource
+
+```text
+GlueDataBrewRulesets
+```

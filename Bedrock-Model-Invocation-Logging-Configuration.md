@@ -1,0 +1,9 @@
+
+# BedrockModelInvocationLoggingConfiguration
+
+
+## Resource
+
+```text
+BedrockModelInvocationLoggingConfiguration
+```

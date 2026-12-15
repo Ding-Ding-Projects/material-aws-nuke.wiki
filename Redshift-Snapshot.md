@@ -1,0 +1,9 @@
+
+# RedshiftSnapshot
+
+
+## Resource
+
+```text
+RedshiftSnapshot
+```

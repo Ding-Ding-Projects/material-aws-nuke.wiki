@@ -1,0 +1,9 @@
+
+# CloudWatchLogsDestination
+
+
+## Resource
+
+```text
+CloudWatchLogsDestination
+```

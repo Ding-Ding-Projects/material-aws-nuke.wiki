@@ -1,0 +1,9 @@
+
+# GlueTrigger
+
+
+## Resource
+
+```text
+GlueTrigger
+```

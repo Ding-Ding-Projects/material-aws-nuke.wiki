@@ -1,0 +1,9 @@
+
+# WAFRegionalRulePredicate
+
+
+## Resource
+
+```text
+WAFRegionalRulePredicate
+```

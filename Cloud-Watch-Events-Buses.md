@@ -1,0 +1,9 @@
+
+# CloudWatchEventsBuses
+
+
+## Resource
+
+```text
+CloudWatchEventsBuses
+```

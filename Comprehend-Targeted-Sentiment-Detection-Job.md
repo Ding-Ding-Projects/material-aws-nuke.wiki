@@ -1,0 +1,9 @@
+
+# ComprehendTargetedSentimentDetectionJob
+
+
+## Resource
+
+```text
+ComprehendTargetedSentimentDetectionJob
+```

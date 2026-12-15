@@ -1,0 +1,9 @@
+
+# WAFRegionalRegexPatternSet
+
+
+## Resource
+
+```text
+WAFRegionalRegexPatternSet
+```

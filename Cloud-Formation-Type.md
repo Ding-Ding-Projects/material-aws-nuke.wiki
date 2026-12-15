@@ -1,0 +1,9 @@
+
+# CloudFormationType
+
+
+## Resource
+
+```text
+CloudFormationType
+```

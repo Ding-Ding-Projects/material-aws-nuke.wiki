@@ -1,0 +1,9 @@
+
+# DynamoDBTableItem
+
+
+## Resource
+
+```text
+DynamoDBTableItem
+```

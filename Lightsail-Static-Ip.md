@@ -1,0 +1,9 @@
+
+# LightsailStaticIP
+
+
+## Resource
+
+```text
+LightsailStaticIP
+```

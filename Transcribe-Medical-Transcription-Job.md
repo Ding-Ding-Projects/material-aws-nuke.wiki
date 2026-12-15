@@ -1,0 +1,9 @@
+
+# TranscribeMedicalTranscriptionJob
+
+
+## Resource
+
+```text
+TranscribeMedicalTranscriptionJob
+```

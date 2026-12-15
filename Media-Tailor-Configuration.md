@@ -1,0 +1,9 @@
+
+# MediaTailorConfiguration
+
+
+## Resource
+
+```text
+MediaTailorConfiguration
+```

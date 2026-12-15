@@ -1,0 +1,9 @@
+
+# SSMResourceDataSync
+
+
+## Resource
+
+```text
+SSMResourceDataSync
+```

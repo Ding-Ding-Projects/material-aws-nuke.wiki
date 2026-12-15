@@ -1,0 +1,9 @@
+
+# GuardDutyDetector
+
+
+## Resource
+
+```text
+GuardDutyDetector
+```

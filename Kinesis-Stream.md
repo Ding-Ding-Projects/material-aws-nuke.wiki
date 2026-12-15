@@ -1,0 +1,9 @@
+
+# KinesisStream
+
+
+## Resource
+
+```text
+KinesisStream
+```

@@ -1,0 +1,9 @@
+
+# ComprehendKeyPhrasesDetectionJob
+
+
+## Resource
+
+```text
+ComprehendKeyPhrasesDetectionJob
+```

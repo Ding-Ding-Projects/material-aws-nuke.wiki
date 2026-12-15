@@ -1,0 +1,9 @@
+
+# SageMakerUserProfiles
+
+
+## Resource
+
+```text
+SageMakerUserProfiles
+```

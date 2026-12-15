@@ -1,0 +1,9 @@
+
+# IoTThingTypeState
+
+
+## Resource
+
+```text
+IoTThingTypeState
+```

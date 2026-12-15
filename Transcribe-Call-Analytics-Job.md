@@ -1,0 +1,9 @@
+
+# TranscribeCallAnalyticsJob
+
+
+## Resource
+
+```text
+TranscribeCallAnalyticsJob
+```

@@ -1,0 +1,9 @@
+
+# RedshiftServerlessWorkgroup
+
+
+## Resource
+
+```text
+RedshiftServerlessWorkgroup
+```

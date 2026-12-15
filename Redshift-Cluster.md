@@ -1,0 +1,9 @@
+
+# RedshiftCluster
+
+
+## Resource
+
+```text
+RedshiftCluster
+```

@@ -1,0 +1,9 @@
+
+# LexSlotType
+
+
+## Resource
+
+```text
+LexSlotType
+```

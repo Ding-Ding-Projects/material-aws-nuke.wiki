@@ -1,0 +1,9 @@
+
+# SageMakerEndpoint
+
+
+## Resource
+
+```text
+SageMakerEndpoint
+```

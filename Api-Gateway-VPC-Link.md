@@ -1,0 +1,9 @@
+
+# APIGatewayVpcLink
+
+
+## Resource
+
+```text
+APIGatewayVpcLink
+```

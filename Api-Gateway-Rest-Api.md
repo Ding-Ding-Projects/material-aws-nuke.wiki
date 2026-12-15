@@ -1,0 +1,9 @@
+
+# APIGatewayRestAPI
+
+
+## Resource
+
+```text
+APIGatewayRestAPI
+```

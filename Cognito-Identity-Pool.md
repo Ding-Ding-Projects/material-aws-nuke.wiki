@@ -1,0 +1,9 @@
+
+# CognitoIdentityPool
+
+
+## Resource
+
+```text
+CognitoIdentityPool
+```

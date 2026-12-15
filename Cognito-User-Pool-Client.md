@@ -1,0 +1,9 @@
+
+# CognitoUserPoolClient
+
+
+## Resource
+
+```text
+CognitoUserPoolClient
+```

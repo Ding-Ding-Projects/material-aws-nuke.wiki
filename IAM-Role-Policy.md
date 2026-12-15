@@ -1,0 +1,9 @@
+
+# IAMRolePolicy
+
+
+## Resource
+
+```text
+IAMRolePolicy
+```

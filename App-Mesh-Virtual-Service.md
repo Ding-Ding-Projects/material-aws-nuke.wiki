@@ -1,0 +1,9 @@
+
+# AppMeshVirtualService
+
+
+## Resource
+
+```text
+AppMeshVirtualService
+```

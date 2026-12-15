@@ -1,0 +1,9 @@
+
+# ServiceCatalogPrincipalPortfolioAttachment
+
+
+## Resource
+
+```text
+ServiceCatalogPrincipalPortfolioAttachment
+```

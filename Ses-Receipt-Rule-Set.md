@@ -1,0 +1,9 @@
+
+# SESReceiptRuleSet
+
+
+## Resource
+
+```text
+SESReceiptRuleSet
+```

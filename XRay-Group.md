@@ -1,0 +1,9 @@
+
+# XRayGroup
+
+
+## Resource
+
+```text
+XRayGroup
+```

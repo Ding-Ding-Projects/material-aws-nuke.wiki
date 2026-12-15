@@ -1,0 +1,9 @@
+
+# ServiceDiscoveryInstance
+
+
+## Resource
+
+```text
+ServiceDiscoveryInstance
+```

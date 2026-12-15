@@ -1,0 +1,9 @@
+
+# AppSyncGraphqlAPI
+
+
+## Resource
+
+```text
+AppSyncGraphqlAPI
+```

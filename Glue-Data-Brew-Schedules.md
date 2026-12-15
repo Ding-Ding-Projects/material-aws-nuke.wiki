@@ -1,0 +1,9 @@
+
+# GlueDataBrewSchedules
+
+
+## Resource
+
+```text
+GlueDataBrewSchedules
+```

@@ -1,0 +1,9 @@
+
+# RekognitionCollection
+
+
+## Resource
+
+```text
+RekognitionCollection
+```

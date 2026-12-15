@@ -1,0 +1,9 @@
+
+# CloudTrailTrail
+
+
+## Resource
+
+```text
+CloudTrailTrail
+```

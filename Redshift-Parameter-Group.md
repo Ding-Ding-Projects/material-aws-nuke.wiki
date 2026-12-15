@@ -1,0 +1,9 @@
+
+# RedshiftParameterGroup
+
+
+## Resource
+
+```text
+RedshiftParameterGroup
+```

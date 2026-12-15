@@ -1,0 +1,9 @@
+
+# SSMParameter
+
+
+## Resource
+
+```text
+SSMParameter
+```

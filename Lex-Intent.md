@@ -1,0 +1,9 @@
+
+# LexIntent
+
+
+## Resource
+
+```text
+LexIntent
+```

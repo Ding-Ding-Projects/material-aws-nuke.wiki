@@ -1,0 +1,9 @@
+
+# GlueDataBrewProjects
+
+
+## Resource
+
+```text
+GlueDataBrewProjects
+```

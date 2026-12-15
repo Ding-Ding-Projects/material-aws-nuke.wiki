@@ -1,0 +1,9 @@
+
+# CodeArtifactDomain
+
+
+## Resource
+
+```text
+CodeArtifactDomain
+```

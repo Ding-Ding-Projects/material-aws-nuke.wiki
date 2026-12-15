@@ -1,0 +1,9 @@
+
+# CodeCommitRepository
+
+
+## Resource
+
+```text
+CodeCommitRepository
+```

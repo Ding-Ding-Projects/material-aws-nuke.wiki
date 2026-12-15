@@ -1,0 +1,9 @@
+
+# IoTAuthorizer
+
+
+## Resource
+
+```text
+IoTAuthorizer
+```

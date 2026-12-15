@@ -1,0 +1,9 @@
+
+# InspectorAssessmentTemplate
+
+
+## Resource
+
+```text
+InspectorAssessmentTemplate
+```

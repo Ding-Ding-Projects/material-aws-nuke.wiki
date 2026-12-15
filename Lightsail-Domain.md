@@ -1,0 +1,9 @@
+
+# LightsailDomain
+
+
+## Resource
+
+```text
+LightsailDomain
+```

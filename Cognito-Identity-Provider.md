@@ -1,0 +1,9 @@
+
+# CognitoIdentityProvider
+
+
+## Resource
+
+```text
+CognitoIdentityProvider
+```

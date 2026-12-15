@@ -1,0 +1,9 @@
+
+# LexModelBuildingServiceBotAlias
+
+
+## Resource
+
+```text
+LexModelBuildingServiceBotAlias
+```

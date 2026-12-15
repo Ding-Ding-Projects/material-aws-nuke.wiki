@@ -1,0 +1,9 @@
+
+# WAFWebACLRuleAttachment
+
+
+## Resource
+
+```text
+WAFWebACLRuleAttachment
+```

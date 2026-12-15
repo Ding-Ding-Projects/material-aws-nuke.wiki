@@ -1,0 +1,9 @@
+
+# AutoScalingPlansScalingPlan
+
+
+## Resource
+
+```text
+AutoScalingPlansScalingPlan
+```

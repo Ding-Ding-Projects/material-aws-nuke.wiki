@@ -1,0 +1,9 @@
+
+# IAMUserHTTPSGitCredential
+
+
+## Resource
+
+```text
+IAMUserHTTPSGitCredential
+```

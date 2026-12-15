@@ -1,0 +1,9 @@
+
+# ComprehendEntitiesDetectionJob
+
+
+## Resource
+
+```text
+ComprehendEntitiesDetectionJob
+```

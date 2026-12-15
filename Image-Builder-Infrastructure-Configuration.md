@@ -1,0 +1,9 @@
+
+# ImageBuilderInfrastructureConfiguration
+
+
+## Resource
+
+```text
+ImageBuilderInfrastructureConfiguration
+```

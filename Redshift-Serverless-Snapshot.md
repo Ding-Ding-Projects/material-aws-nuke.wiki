@@ -1,0 +1,9 @@
+
+# RedshiftServerlessSnapshot
+
+
+## Resource
+
+```text
+RedshiftServerlessSnapshot
+```

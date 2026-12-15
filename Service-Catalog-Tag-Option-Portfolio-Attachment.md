@@ -1,0 +1,9 @@
+
+# ServiceCatalogTagOptionPortfolioAttachment
+
+
+## Resource
+
+```text
+ServiceCatalogTagOptionPortfolioAttachment
+```

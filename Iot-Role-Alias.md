@@ -1,0 +1,9 @@
+
+# IoTRoleAlias
+
+
+## Resource
+
+```text
+IoTRoleAlias
+```

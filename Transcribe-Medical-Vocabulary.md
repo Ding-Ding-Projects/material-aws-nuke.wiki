@@ -1,0 +1,9 @@
+
+# TranscribeMedicalVocabulary
+
+
+## Resource
+
+```text
+TranscribeMedicalVocabulary
+```

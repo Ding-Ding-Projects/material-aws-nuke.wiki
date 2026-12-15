@@ -1,0 +1,9 @@
+
+# ElasticTranscoderPipeline
+
+
+## Resource
+
+```text
+ElasticTranscoderPipeline
+```

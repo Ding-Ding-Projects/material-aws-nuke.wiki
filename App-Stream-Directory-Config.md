@@ -1,0 +1,9 @@
+
+# AppStreamDirectoryConfig
+
+
+## Resource
+
+```text
+AppStreamDirectoryConfig
+```

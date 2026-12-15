@@ -1,0 +1,9 @@
+
+# IAMAccountSettingPasswordPolicy
+
+
+## Resource
+
+```text
+IAMAccountSettingPasswordPolicy
+```

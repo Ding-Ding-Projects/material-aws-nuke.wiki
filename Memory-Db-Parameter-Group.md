@@ -1,0 +1,9 @@
+
+# MemoryDBParameterGroup
+
+
+## Resource
+
+```text
+MemoryDBParameterGroup
+```

@@ -1,0 +1,9 @@
+
+# BatchJobQueueState
+
+
+## Resource
+
+```text
+BatchJobQueueState
+```

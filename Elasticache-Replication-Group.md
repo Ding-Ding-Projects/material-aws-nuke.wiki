@@ -1,0 +1,9 @@
+
+# ElasticacheReplicationGroup
+
+
+## Resource
+
+```text
+ElasticacheReplicationGroup
+```

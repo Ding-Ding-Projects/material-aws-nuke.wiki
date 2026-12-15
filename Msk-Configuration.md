@@ -1,0 +1,9 @@
+
+# MSKConfiguration
+
+
+## Resource
+
+```text
+MSKConfiguration
+```

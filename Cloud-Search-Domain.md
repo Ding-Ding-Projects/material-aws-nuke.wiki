@@ -1,0 +1,9 @@
+
+# CloudSearchDomain
+
+
+## Resource
+
+```text
+CloudSearchDomain
+```

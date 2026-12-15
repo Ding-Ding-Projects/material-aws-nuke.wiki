@@ -1,0 +1,9 @@
+
+# AppConfigHostedConfigurationVersion
+
+
+## Resource
+
+```text
+AppConfigHostedConfigurationVersion
+```

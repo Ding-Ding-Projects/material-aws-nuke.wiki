@@ -1,0 +1,9 @@
+
+# IoTTopicRule
+
+
+## Resource
+
+```text
+IoTTopicRule
+```

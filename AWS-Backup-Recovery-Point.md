@@ -1,0 +1,9 @@
+
+# AWSBackupRecoveryPoint
+
+
+## Resource
+
+```text
+AWSBackupRecoveryPoint
+```

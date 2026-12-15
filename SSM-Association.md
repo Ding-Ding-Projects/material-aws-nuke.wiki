@@ -1,0 +1,9 @@
+
+# SSMAssociation
+
+
+## Resource
+
+```text
+SSMAssociation
+```

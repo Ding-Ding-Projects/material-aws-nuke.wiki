@@ -1,0 +1,9 @@
+
+# GlueDataBrewJobs
+
+
+## Resource
+
+```text
+GlueDataBrewJobs
+```

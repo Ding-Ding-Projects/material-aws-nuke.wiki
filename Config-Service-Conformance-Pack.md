@@ -1,0 +1,9 @@
+
+# ConfigServiceConformancePack
+
+
+## Resource
+
+```text
+ConfigServiceConformancePack
+```

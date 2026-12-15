@@ -1,0 +1,9 @@
+
+# AppMeshVirtualGateway
+
+
+## Resource
+
+```text
+AppMeshVirtualGateway
+```

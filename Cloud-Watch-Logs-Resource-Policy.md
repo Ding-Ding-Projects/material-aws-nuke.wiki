@@ -1,0 +1,9 @@
+
+# CloudWatchLogsResourcePolicy
+
+
+## Resource
+
+```text
+CloudWatchLogsResourcePolicy
+```

@@ -1,0 +1,9 @@
+
+# ApplicationAutoScalingScalableTarget
+
+
+## Resource
+
+```text
+ApplicationAutoScalingScalableTarget
+```

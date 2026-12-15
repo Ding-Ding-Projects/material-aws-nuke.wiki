@@ -1,0 +1,9 @@
+
+# IAMUserPolicy
+
+
+## Resource
+
+```text
+IAMUserPolicy
+```

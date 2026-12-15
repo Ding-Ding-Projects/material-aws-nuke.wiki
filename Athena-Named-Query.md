@@ -1,0 +1,9 @@
+
+# AthenaNamedQuery
+
+
+## Resource
+
+```text
+AthenaNamedQuery
+```

@@ -1,0 +1,9 @@
+
+# MemoryDBSubnetGroup
+
+
+## Resource
+
+```text
+MemoryDBSubnetGroup
+```

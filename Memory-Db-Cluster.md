@@ -1,0 +1,9 @@
+
+# MemoryDBCluster
+
+
+## Resource
+
+```text
+MemoryDBCluster
+```

@@ -1,0 +1,9 @@
+
+# RedshiftServerlessNamespace
+
+
+## Resource
+
+```text
+RedshiftServerlessNamespace
+```

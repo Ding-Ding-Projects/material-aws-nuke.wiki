@@ -1,0 +1,9 @@
+
+# ComprehendEndpoint
+
+
+## Resource
+
+```text
+ComprehendEndpoint
+```

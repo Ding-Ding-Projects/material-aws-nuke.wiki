@@ -1,0 +1,9 @@
+
+# LightsailLoadBalancer
+
+
+## Resource
+
+```text
+LightsailLoadBalancer
+```

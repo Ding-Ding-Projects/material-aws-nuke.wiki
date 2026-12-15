@@ -1,0 +1,9 @@
+
+# GlueDevEndpoint
+
+
+## Resource
+
+```text
+GlueDevEndpoint
+```

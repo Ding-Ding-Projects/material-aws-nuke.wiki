@@ -1,0 +1,9 @@
+
+# WAFRegionalIPSet
+
+
+## Resource
+
+```text
+WAFRegionalIPSet
+```

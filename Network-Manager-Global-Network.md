@@ -1,0 +1,9 @@
+
+# NetworkManagerGlobalNetwork
+
+
+## Resource
+
+```text
+NetworkManagerGlobalNetwork
+```

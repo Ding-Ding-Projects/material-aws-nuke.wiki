@@ -1,0 +1,9 @@
+
+# ImageBuilderDistributionConfiguration
+
+
+## Resource
+
+```text
+ImageBuilderDistributionConfiguration
+```

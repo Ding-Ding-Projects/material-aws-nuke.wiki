@@ -1,0 +1,9 @@
+
+# AWSBackupVaultAccessPolicy
+
+
+## Resource
+
+```text
+AWSBackupVaultAccessPolicy
+```

@@ -1,0 +1,9 @@
+
+# SQSQueue
+
+
+## Resource
+
+```text
+SQSQueue
+```

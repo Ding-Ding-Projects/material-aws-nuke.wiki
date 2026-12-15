@@ -1,0 +1,9 @@
+
+# BillingCostandUsageReport
+
+
+## Resource
+
+```text
+BillingCostandUsageReport
+```

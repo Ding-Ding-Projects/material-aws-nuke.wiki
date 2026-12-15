@@ -1,0 +1,9 @@
+
+# KinesisVideoProject
+
+
+## Resource
+
+```text
+KinesisVideoProject
+```

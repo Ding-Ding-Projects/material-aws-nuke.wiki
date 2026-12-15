@@ -1,0 +1,9 @@
+
+# ElasticacheUser
+
+
+## Resource
+
+```text
+ElasticacheUser
+```

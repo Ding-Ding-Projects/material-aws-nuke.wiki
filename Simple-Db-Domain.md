@@ -1,0 +1,9 @@
+
+# SimpleDBDomain
+
+
+## Resource
+
+```text
+SimpleDBDomain
+```

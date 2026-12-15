@@ -1,0 +1,9 @@
+
+# ManagedBlockchainMember
+
+
+## Resource
+
+```text
+ManagedBlockchainMember
+```

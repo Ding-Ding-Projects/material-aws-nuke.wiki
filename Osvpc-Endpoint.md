@@ -1,0 +1,9 @@
+
+# OSVPCEndpoint
+
+
+## Resource
+
+```text
+OSVPCEndpoint
+```

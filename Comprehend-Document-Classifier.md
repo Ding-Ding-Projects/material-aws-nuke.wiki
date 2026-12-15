@@ -1,0 +1,9 @@
+
+# ComprehendDocumentClassifier
+
+
+## Resource
+
+```text
+ComprehendDocumentClassifier
+```

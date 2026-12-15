@@ -1,0 +1,9 @@
+
+# TranscribeLanguageModel
+
+
+## Resource
+
+```text
+TranscribeLanguageModel
+```

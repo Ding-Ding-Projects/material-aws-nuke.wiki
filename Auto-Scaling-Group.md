@@ -1,0 +1,9 @@
+
+# AutoScalingGroup
+
+
+## Resource
+
+```text
+AutoScalingGroup
+```

@@ -1,0 +1,9 @@
+
+# MediaConvertJobTemplate
+
+
+## Resource
+
+```text
+MediaConvertJobTemplate
+```

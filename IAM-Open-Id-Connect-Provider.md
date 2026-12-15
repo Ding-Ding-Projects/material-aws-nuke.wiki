@@ -1,0 +1,9 @@
+
+# IAMOpenIDConnectProvider
+
+
+## Resource
+
+```text
+IAMOpenIDConnectProvider
+```

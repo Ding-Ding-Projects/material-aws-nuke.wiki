@@ -1,0 +1,9 @@
+
+# BatchComputeEnvironment
+
+
+## Resource
+
+```text
+BatchComputeEnvironment
+```
