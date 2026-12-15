@@ -48,6 +48,7 @@
 - [Resources](Development-Resources)
 - [Releases](Development-Releases)
 - [Testing](Development-Testing)
+- [Desktop App Extensions](Development-Desktop-App-Extensions)
 
 **Resources**
 
